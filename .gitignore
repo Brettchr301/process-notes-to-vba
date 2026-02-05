@@ -1,0 +1,21 @@
+# Generated output
+*.bas
+output/
+
+# Logs
+*.log
+
+# Temp files
+~$*
+*.tmp
+*.bak
+
+# Thumbs
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
+
+# PowerShell
+*.ps1xml
